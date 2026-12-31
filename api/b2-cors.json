@@ -1,0 +1,13 @@
+[
+  {
+    "corsRuleName": "smart-tv-browser-multipart",
+    "allowedOrigins": [
+      "http://localhost:5173",
+      "https://YOUR-PAGES-DOMAIN.pages.dev"
+    ],
+    "allowedOperations": ["s3_put", "s3_get", "s3_head"],
+    "allowedHeaders": ["*"],
+    "exposeHeaders": ["ETag"],
+    "maxAgeSeconds": 3600
+  }
+]

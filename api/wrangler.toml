@@ -1,0 +1,25 @@
+name = "tv-api"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+
+[vars]
+FRONTEND_ORIGIN = "http://localhost:5173"
+# Use the endpoint matching your Backblaze B2 bucket region, for example:
+# B2_REGION = "us-west-004"
+# B2_ENDPOINT = "https://s3.us-west-004.backblazeb2.com"
+B2_REGION = "us-west-004"
+B2_ENDPOINT = "https://s3.us-east-005.backblazeb2.com"
+B2_BUCKET_NAME = "smart-tv-movies"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "tv"
+database_id = "e5925ab0-755c-46e8-abf1-cc1fbed23ed3"
+
+[[ratelimits]]
+name = "LOGIN"
+namespace_id = "1001"
+simple = { limit = 5, period = 60 }
+
+[triggers]
+crons = ["0 3 * * *"]
